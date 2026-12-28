@@ -33,25 +33,28 @@ Through this project, I aim to explore Python concepts and build practical skill
 - Understand clean and maintainable code.
 
 ## 📁 Project Structure
-'''text
+```text
 PyFileManager/
 ├── main.py
 ├── basics_quicknotes.py
 ├── README.md
 └── .gitignore
+```
 
 ## 🚀 Getting Started
 Clone this repository:
-'''bash
-git clone https://github.com/ghostinthecode-hack/PyFileManager.git'''
-
+```bash
+git clone https://github.com/ghostinthecode-hack/PyFileManager.git
+```
 Navigate to the project directory:
-bash
+```bash
 cd PyFileManager
+```
 
 Run the project:
-bash
+```bash
 python main.py
+```
 
 ## 📈 My Learning Journey
 
