@@ -39,7 +39,6 @@ PyFileManager/
 ├── basics_quicknotes.py
 ├── README.md
 └── .gitignore
-'''
 
 ## 🚀 Getting Started
 Clone this repository:
