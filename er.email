@@ -1,0 +1,13 @@
+[33mcommit bfae3b673ace8ac3a71e98eb43b12f203535dd35[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Ghostinthecode <ghostinthemalware@gamil.com>
+Date:   Wed Dec 30 17:18:13 2026 +0530
+
+    Add practice_exercise.ipynb
+
+[33mcommit ffb9039689b5f1c512588f1b92c0729ee54b3518[m
+Author: Vansh <ghostinthemalware@gmail.com>
+Date:   Mon Dec 28 21:27:26 2026 +0530
+
+    Fix formatting in README for clarity
+    
+    Updated code formatting for project structure and commands.
