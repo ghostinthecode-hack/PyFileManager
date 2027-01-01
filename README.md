@@ -35,10 +35,12 @@ Through this project, I aim to explore Python concepts and build practical skill
 ## 📁 Project Structure
 ```text
 PyFileManager/
-├── main.py
-├── basics_quicknotes.py
-├── README.md
-└── .gitignore
+├── main.py                  # Core File Information Analyzer exercise
+├── basics_quicknotes.py     # Quick Python syntax & concept notes
+├── Practice_exercise.ipynb  # Interactive Jupyter practice notebook
+├── String_manipulation.py   # String methods and manipulation practice
+├── README.md                # Repository documentation
+└── .gitignore               # Files ignored by Git
 ```
 
 ## 🚀 Getting Started
